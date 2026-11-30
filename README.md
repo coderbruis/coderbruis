@@ -1,5 +1,3 @@
-[English](./README.md) · [简体中文](./README.zh-CN.md)
-
 # Hi, I'm CoderBruis 👋
 
 **Senior Backend Engineer · Full-Stack · Distributed Systems · Middleware · AI Agents**
