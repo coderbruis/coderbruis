@@ -25,3 +25,4 @@ redis: https://cdn.jsdelivr.net/npm/simple-icons@15.0.0/icons/redis.svg
 elasticsearch: https://cdn.jsdelivr.net/npm/simple-icons@15.0.0/icons/elasticsearch.svg
 kafka: https://cdn.jsdelivr.net/npm/simple-icons@15.0.0/icons/apachekafka.svg
 rocketmq: https://cdn.jsdelivr.net/npm/simple-icons@15.0.0/icons/apacherocketmq.svg
+rust: https://cdn.jsdelivr.net/npm/simple-icons@15.0.0/icons/rust.svg

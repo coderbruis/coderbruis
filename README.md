@@ -10,7 +10,7 @@ On the AI side, I build agent applications with Python, FastAPI, LangChain, Lang
 
 ## Tech Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/tech-stack/java-dark.svg"><img src="./profile/tech-stack/java-light.svg" width="400" alt="JAVA &amp; SPRING: Java, Spring Boot, Spring Cloud"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/tech-stack/java-dark.svg"><img src="./profile/tech-stack/java-light.svg" width="400" alt="LANGUAGES &amp; FRAMEWORKS: Java, Rust, Spring Boot, Spring Cloud"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/tech-stack/middleware-dark.svg"><img src="./profile/tech-stack/middleware-light.svg" width="400" alt="MIDDLEWARE &amp; NETWORKING: Kafka, RocketMQ, Dubbo, Netty"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/tech-stack/ai-dark.svg"><img src="./profile/tech-stack/ai-light.svg" width="400" alt="AI &amp; AGENTS: Python, FastAPI, LangChain, LangGraph, AgentScope"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/tech-stack/devops-dark.svg"><img src="./profile/tech-stack/devops-light.svg" width="400" alt="CLOUD &amp; DEVOPS: Docker, Kubernetes"></picture>
