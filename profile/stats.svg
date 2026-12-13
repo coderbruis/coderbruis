@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">CoderBruis&#39; GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 4018, Total Commits  (last year) : 120, Total PRs: 38, Total Issues: 16, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 4018, Total Commits  (last year) : 120, Total PRs: 40, Total Issues: 16, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 88.31527840502692;
+        stroke-dashoffset: 87.30072284661586;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >38</text>
+      >40</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
